@@ -1,0 +1,1 @@
+A game coded using java. The game is supposed to be similar to the classic game "Pang". You are supposed to shoot the balls and destroy them by doing so (The game in the project doesn't fully function).
